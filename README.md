@@ -1,63 +1,99 @@
-# Leonardo Brito
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/traco-escuro.svg">
+  <img src="assets/traco-claro.svg" width="100%" alt="Traço de OTDR da minha carreira: dados do ERP, atendimento, a rede, Performa e IA, seguindo para a próxima conexão.">
+</picture>
 
-**Analista de Dados e Analytics Engineer**
+Um OTDR manda um pulso de luz pela fibra e desenha tudo o que encontra no caminho: cada conector, cada emenda, o ponto onde a fibra termina. Trabalho num provedor de internet por fibra, então achei justo me apresentar do mesmo jeito.
 
-Atuo na área de Governança de uma operadora de telecom, construindo sistemas de dados a serviço de controle, auditoria e conformidade. Transformo planilhas manuais e processos espalhados em pipelines de ETL, integrações com ERP e dashboards em produção, e mais recentemente em uma camada de IA aplicada à operação.
+Sou analista de dados na área de Governança. Na prática, escrevo os sistemas que respondem às perguntas difíceis da empresa. Quanto cada vendedor recebe este mês? Por que esse cliente cancelou? Qual caixa de rede caiu às 3h da manhã, e quem precisa saber disso antes de o cliente ligar?
 
-O que me diferencia é o foco em dados para governança e controle operacional, não apenas em visualização: auditoria de comissões, monitoramento de inadimplência, controle de acesso e rastreabilidade de manutenção. A maioria dos projetos aqui nasceu de um problema real que eu vi acontecer no dia a dia, como fechamento de comissão errado, manutenção de infraestrutura perdida ou dado de atendimento espalhado em três ferramentas. Cada um virou um sistema rodando em produção.
+**Procuro:** vaga de Analista de Dados ou Analytics Engineer.
 
-Aberto a novas oportunidades como Analista de Dados ou Analytics Engineer.
+## Em números
 
-## Projetos em destaque
+| Quanto | O quê |
+|---:|:---|
+| **1.019** | commits no Performa, o sistema que eu mantenho, desde abril de 2026 |
+| **50** | telas e 50 módulos de backend nesse mesmo sistema |
+| **73** | rotinas agendadas: fechamentos, alertas, avisos a clientes e envios para a diretoria |
+| **414** | arquivos de teste automatizado |
+| **17 mil** | ONUs acompanhadas pelo monitor de rede |
+| **50+** | relatórios em Power BI entregues às áreas |
 
-**[Sistema de IA Multi-Agente](https://github.com/Leonardobrito95/sistema-ia-multiagente)**
-Plataforma com 6 agentes especializados coordenados por um orquestrador, que responde perguntas operacionais em linguagem natural e dispara alertas proativos por WhatsApp e e-mail. Usa Gemini 2.5 Flash nos agentes e Claude Opus 4.8 na orquestração, com PII removida antes de qualquer dado chegar ao modelo.
-`Python` `FastAPI` `PostgreSQL` `pgvector` `LLMs` `WebSocket`
+## Tabela de eventos
 
-**[Comercial Dashboard](https://github.com/Leonardobrito95/comercial-dashboard)**
-Dashboard analítico que unifica três fontes (VoIP em MongoDB, CRM/IXC em MySQL e analytics em PostgreSQL) num só painel, com ETL agendado e agregações diárias pré-calculadas por equipe comercial.
-`Python` `Streamlit` `Plotly` `MongoDB` `MySQL` `PostgreSQL` `APScheduler`
+No laudo de um OTDR, cada evento da fibra vira uma linha da tabela. Estes são os meus.
 
-**[OTDR Dashboard](https://github.com/Leonardobrito95/otdr-dashboard)**
-Monitoramento de mais de 17.000 ONUs de fibra óptica em tempo real, cruzando a API da SmartOLT com o billing e um histórico próprio, com alertas autônomos na degradação de sinal.
-`Python` `Flask` `PostgreSQL` `MySQL` `REST`
+| Evento | O que eu construí | Onde ver |
+|---|---|---|
+| **1. Dados do ERP**<br><sub>conector</sub> | ETL do ERP (IXC, MariaDB) para um PostgreSQL pensado para leitura, e mais de 50 relatórios em Power BI com DAX e Power Query | [Estoque](https://github.com/Leonardobrito95/estoque-dashboard)<br>[Power BI](https://github.com/Leonardobrito95/powerbi-relatorios) |
+| **2. Atendimento**<br><sub>emenda</sub> | Painéis que juntam telefonia (MongoDB), CRM e ERP (MySQL): TMA, TME, desempenho por agente e o controle de quem recebeu o contato de pós-venda | [Comercial](https://github.com/Leonardobrito95/comercial-dashboard)<br>[Dash CTO](https://github.com/Leonardobrito95/dash-cto)<br>[Pós-instalação](https://github.com/Leonardobrito95/dashboard-pos-instalacao) |
+| **3. A rede**<br><sub>conector</sub> | Monitor de 17 mil ONUs que separa queda de energia de rompimento de fibra, e o sistema de vistoria dos pontos de presença da rede, com prazo para cada pendência | [OTDR](https://github.com/Leonardobrito95/otdr-dashboard)<br>[Vistoria de POPs](https://github.com/Leonardobrito95/sistema-vistoria-pop) |
+| **4. Performa**<br><sub>o maior pico</sub> | O sistema de gestão que a empresa usa no dia a dia, da diretoria ao atendimento | privado, detalhes abaixo |
+| **5. IA**<br><sub>ganho</sub> | Agentes que respondem perguntas da operação em linguagem natural, com os dados pessoais removidos antes de chegar ao modelo | [Multiagente](https://github.com/Leonardobrito95/sistema-ia-multiagente) |
 
-**Canaã Performance**
-Sistema web para centralizar o registro e a auditoria de comissões de múltiplas equipes. Integra ao ERP IXC via MariaDB para validar contratos em tempo real e eliminar divergências no fechamento mensal.
-`Node.js` `TypeScript` `Vue 3` `PostgreSQL` `MariaDB` `Docker`
+## Evento 4: Performa
 
-**[Dash CTO](https://github.com/Leonardobrito95/dash-cto)**
-Dashboard executivo de performance para Call Center, integrando telefonia VoIP e WhatsApp. KPIs de TMA, TME e performance por agente calculados via MongoDB Aggregation Pipeline.
-`Python` `FastAPI` `MongoDB`
+Comecei o Performa em abril de 2026 para acabar com a comissão fechada em planilha. Ele cresceu porque cada área trazia o problema seguinte, e hoje é o lugar onde diretoria, gestores e operação leem os mesmos números.
 
-**[Sistema Vistoria POP](https://github.com/Leonardobrito95/sistema-vistoria-pop)**
-Gestão de vistorias e manutenção preventiva de 8 pontos de infraestrutura de rede. Gera pendências automaticamente a partir dos problemas identificados, monitora prazos e envia alertas por e-mail antes do vencimento.
-`Python` `Flask` `PostgreSQL` `systemd`
+**O que ele faz**
+- Fecha a comissão e a premiação dos vendedores direto do ERP, com trilha de divergências e escalonamento quando ninguém decide.
+- Mede churn, retenção e faturamento líquido contra a meta, e manda o resumo semanal para a diretoria.
+- Acompanha o tempo de espera e de resposta do call center por fila, lendo a plataforma de atendimento.
+- Avisa os clientes afetados por uma manutenção de rede, por WhatsApp e e-mail, 48 e 6 horas antes. A resposta automática de robô é reconhecida e não vira atendimento.
+- Quando vários clientes da mesma OLT caem juntos, abre o incidente no grupo do NOC sozinho.
+- Tem o C.A.I.O., um agente de IA que investiga perguntas da diretoria. Ele consulta primeiro o indicador oficial do sistema e só depois o dado bruto. O relatório em PDF é montado pelo servidor, não pelo modelo.
 
-**[Estoque Dashboard](https://github.com/Leonardobrito95/estoque-dashboard)**
-Dashboard operacional com ETL próprio que extrai movimentações e materiais do ERP (IXC/MariaDB), transforma e carrega num PostgreSQL otimizado para leitura.
-`Node.js` `Express` `PostgreSQL` `MariaDB`
+**Como ele é feito**
+- Vue 3 e TypeScript no front, Express e TypeScript no backend, PostgreSQL com Prisma, e o banco do ERP só para leitura.
+- O deploy roda a suíte de testes e o build, e volta sozinho para a versão anterior se a ativação falhar.
+- Os testes rodam num ambiente neutro, com uma trava de rede que impede qualquer acesso ao banco de produção.
+- As permissões são por setor e relidas do ERP a cada requisição. Quem muda de área perde o acesso na hora.
 
-**[Dashboard de Acompanhamento Pós-Instalação](https://github.com/Leonardobrito95/dashboard-pos-instalacao)**
-Mede a qualidade do contato pós-venda: quais clientes recém-instalados foram contatados, quem ficou esquecido, e como isso se relaciona com churn, lendo direto do sistema de chamados (IXC).
-`Python` `Flask` `MySQL`
+<details>
+<summary>Como as peças se conectam</summary>
 
-**[Portfólio de Relatórios Power BI](https://github.com/Leonardobrito95/powerbi-relatorios)**
-Catálogo de mais de 50 relatórios e modelos analíticos em Power BI cobrindo Call Center, Campo, Comercial, Estoque, Governança e Infraestrutura.
-`Power BI` `DAX` `Power Query`
-
-## Stack
-
+```mermaid
+flowchart LR
+  ERP[(ERP IXC<br/>só leitura)] --> R[73 rotinas agendadas]
+  ATD[Plataforma de<br/>atendimento] --> R
+  REDE[Gerência das OLTs] --> R
+  R --> PG[(PostgreSQL)]
+  PG --> API[API Express + TypeScript]
+  API --> UI[Vue 3<br/>50 telas]
+  API --> IA[C.A.I.O.<br/>agente de IA]
+  R --> AV[Avisos por<br/>WhatsApp e e-mail]
 ```
-Dados        PostgreSQL · MongoDB · MySQL · MariaDB · pgvector
-Linguagens   Python · TypeScript · Node.js · SQL · C#
-Frameworks   FastAPI · Flask · Streamlit · Express · Vue 3
-ETL e dados  Power Query · DAX · Power BI · pandas · APScheduler
-IA aplicada  LLMs (Gemini, Claude) · function calling · orquestração multi-agente
-Infra        Docker · systemd · ERP IXC · REST · JWT
-```
+
+</details>
+
+O código é privado porque trabalha com dados de clientes. Mostro e explico numa conversa.
+
+## Regras que a produção me ensinou
+
+**Um número, uma definição.** O churn já foi calculado de mais de um jeito dentro da mesma empresa. Hoje ele tem uma definição escrita, combinada com a diretoria, e a tela mostra de onde cada número vem.
+
+**Teste não encosta em produção.** Um teste automatizado chegou a escrever na base real. Desde então os testes rodam isolados, e o deploy confere isso antes de subir.
+
+**O monitor também precisa de monitor.** A fonte de dados da rede já passou dias respondendo vazio sem ninguém perceber. Agora o sistema avisa quando a própria fonte para de responder, e cada tela mostra a idade do dado.
+
+**A tela fala a língua de quem lê.** O sócio recebe a interpretação, a operação recebe o dado, e hipótese não aparece como fato para nenhum dos dois.
+
+## Ferramentas
+
+| Área | O que uso em produção |
+|---|---|
+| Dados | SQL em PostgreSQL, MySQL/MariaDB e MongoDB, modelagem para leitura, ETL agendado, Prisma |
+| Análise e BI | Power BI (DAX, Power Query), pandas, Streamlit, Plotly |
+| Backend | TypeScript com Express, Python com FastAPI e Flask |
+| Frontend | Vue 3, TypeScript, Vite |
+| IA | Claude e Gemini com chamada de ferramentas, RAG com pgvector, anonimização antes do modelo |
+| Operação | Linux, systemd, Docker, nginx, Git, Vitest, integrações REST com ERP, atendimento e WhatsApp |
+
+## Fora do expediente
+
+Um app Android que lê a telemetria do meu carro pela porta OBD-II, só leitura e offline.
 
 ## Contato
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-leonardobrito95-0077B5?style=flat&logo=linkedin)](https://www.linkedin.com/in/leonardobrito95/)
-[![Email](https://img.shields.io/badge/Email-leonardo.brito%40outlook.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:leonardo.brito@outlook.com)
+[LinkedIn](https://www.linkedin.com/in/leonardobrito95/) · [leonardo.brito@outlook.com](mailto:leonardo.brito@outlook.com)
