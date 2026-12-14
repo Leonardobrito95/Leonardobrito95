@@ -1,0 +1,163 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" width="1000" height="430" role="img" aria-labelledby="t">
+<title id="t">Topologia das minhas ferramentas como uma rede GPON: SQL no centro, seis áreas e 28 ferramentas, 26 em produção.</title>
+<rect width="1000" height="430" rx="10" fill="#0E1A23"/>
+<text x="40" y="44" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#EEF3F6">Caixa de ferramentas</text>
+<text x="40" y="66" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" fill="#8FA4B3">Cada ONU é uma ferramenta. Tudo passa pela mesma OLT.</text>
+<text x="960" y="40" text-anchor="end" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#8FA4B3">ONUs provisionadas  28</text>
+<circle cx="760" cy="58" r="4.5" fill="#4CC38A"/>
+<text x="770" y="62" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#8FA4B3">produção 26</text>
+<circle cx="878" cy="58" r="4.5" fill="#E0A63A"/>
+<text x="888" y="62" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#8FA4B3">estudo 2</text>
+<rect x="40" y="110" width="140" height="250" rx="8" fill="#13232E" stroke="#2B4354" stroke-width="1.5"/>
+<text x="110" y="214" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="13" fill="#8FA4B3">OLT</text>
+<text x="110" y="250" text-anchor="middle" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="34" font-weight="700" fill="#F2C14E">SQL</text>
+<text x="110" y="276" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="12" fill="#8FA4B3">6 portas PON</text>
+<rect x="176" y="146" width="8" height="8" rx="1.5" fill="#F2C14E"/>
+<path d="M184,150 C240,150 236,86 292,86" fill="none" stroke="#F2C14E" stroke-width="1.6" opacity="0.85"/>
+<polygon points="292,78 292,94 308,86" fill="#F2C14E"/>
+<text x="300" y="110" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#8FA4B3">1:5</text>
+<text x="322" y="113" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#DCE6EC">Dados</text>
+<line x1="308" y1="86" x2="907.0" y2="86" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<line x1="463.0" y1="86" x2="463.0" y2="96" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="410" y="96" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="423" cy="109" r="4.5" fill="#4CC38A"/>
+<text x="434" y="113.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">PostgreSQL</text>
+<line x1="574.0" y1="86" x2="574.0" y2="96" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="521" y="96" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="534" cy="109" r="4.5" fill="#4CC38A"/>
+<text x="545" y="113.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">MySQL</text>
+<line x1="685.0" y1="86" x2="685.0" y2="96" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="632" y="96" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="645" cy="109" r="4.5" fill="#4CC38A"/>
+<text x="656" y="113.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">MongoDB</text>
+<line x1="796.0" y1="86" x2="796.0" y2="96" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="743" y="96" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="756" cy="109" r="4.5" fill="#4CC38A"/>
+<text x="767" y="113.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Prisma</text>
+<line x1="907.0" y1="86" x2="907.0" y2="96" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="854" y="96" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="867" cy="109" r="4.5" fill="#4CC38A"/>
+<text x="878" y="113.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">ETL</text>
+<rect x="176" y="180" width="8" height="8" rx="1.5" fill="#F2C14E"/>
+<path d="M184,184 C240,184 236,141 292,141" fill="none" stroke="#F2C14E" stroke-width="1.6" opacity="0.85"/>
+<polygon points="292,133 292,149 308,141" fill="#F2C14E"/>
+<text x="300" y="165" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#8FA4B3">1:5</text>
+<text x="322" y="168" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#DCE6EC">BI</text>
+<line x1="308" y1="141" x2="907.0" y2="141" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<line x1="463.0" y1="141" x2="463.0" y2="151" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="410" y="151" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="423" cy="164" r="4.5" fill="#4CC38A"/>
+<text x="434" y="168.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Power BI</text>
+<line x1="574.0" y1="141" x2="574.0" y2="151" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="521" y="151" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="534" cy="164" r="4.5" fill="#4CC38A"/>
+<text x="545" y="168.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">DAX</text>
+<line x1="685.0" y1="141" x2="685.0" y2="151" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="632" y="151" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="645" cy="164" r="4.5" fill="#4CC38A"/>
+<text x="656" y="168.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Power Query</text>
+<line x1="796.0" y1="141" x2="796.0" y2="151" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="743" y="151" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="756" cy="164" r="4.5" fill="#4CC38A"/>
+<text x="767" y="168.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">pandas</text>
+<line x1="907.0" y1="141" x2="907.0" y2="151" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="854" y="151" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="867" cy="164" r="4.5" fill="#4CC38A"/>
+<text x="878" y="168.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Plotly</text>
+<rect x="176" y="214" width="8" height="8" rx="1.5" fill="#F2C14E"/>
+<path d="M184,218 C240,218 236,196 292,196" fill="none" stroke="#F2C14E" stroke-width="1.6" opacity="0.85"/>
+<polygon points="292,188 292,204 308,196" fill="#F2C14E"/>
+<text x="300" y="220" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#8FA4B3">1:5</text>
+<text x="322" y="223" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#DCE6EC">Backend</text>
+<line x1="308" y1="196" x2="907.0" y2="196" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<line x1="463.0" y1="196" x2="463.0" y2="206" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="410" y="206" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="423" cy="219" r="4.5" fill="#4CC38A"/>
+<text x="434" y="223.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Express</text>
+<line x1="574.0" y1="196" x2="574.0" y2="206" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="521" y="206" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="534" cy="219" r="4.5" fill="#4CC38A"/>
+<text x="545" y="223.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">FastAPI</text>
+<line x1="685.0" y1="196" x2="685.0" y2="206" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="632" y="206" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="645" cy="219" r="4.5" fill="#4CC38A"/>
+<text x="656" y="223.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Flask</text>
+<line x1="796.0" y1="196" x2="796.0" y2="206" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="743" y="206" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="756" cy="219" r="4.5" fill="#4CC38A"/>
+<text x="767" y="223.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Node.js</text>
+<line x1="907.0" y1="196" x2="907.0" y2="206" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="854" y="206" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="867" cy="219" r="4.5" fill="#E0A63A"/>
+<text x="878" y="223.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">C# .NET</text>
+<rect x="176" y="248" width="8" height="8" rx="1.5" fill="#F2C14E"/>
+<path d="M184,252 C240,252 236,251 292,251" fill="none" stroke="#F2C14E" stroke-width="1.6" opacity="0.85"/>
+<polygon points="292,243 292,259 308,251" fill="#F2C14E"/>
+<text x="300" y="275" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#8FA4B3">1:4</text>
+<text x="322" y="278" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#DCE6EC">Frontend</text>
+<line x1="308" y1="251" x2="796.0" y2="251" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<line x1="463.0" y1="251" x2="463.0" y2="261" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="410" y="261" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="423" cy="274" r="4.5" fill="#4CC38A"/>
+<text x="434" y="278.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Vue 3</text>
+<line x1="574.0" y1="251" x2="574.0" y2="261" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="521" y="261" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="534" cy="274" r="4.5" fill="#4CC38A"/>
+<text x="545" y="278.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">TypeScript</text>
+<line x1="685.0" y1="251" x2="685.0" y2="261" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="632" y="261" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="645" cy="274" r="4.5" fill="#4CC38A"/>
+<text x="656" y="278.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Vite</text>
+<line x1="796.0" y1="251" x2="796.0" y2="261" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="743" y="261" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2" stroke-dasharray="4 3"/>
+<circle cx="756" cy="274" r="4.5" fill="#E0A63A"/>
+<text x="767" y="278.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Angular</text>
+<rect x="176" y="282" width="8" height="8" rx="1.5" fill="#F2C14E"/>
+<path d="M184,286 C240,286 236,306 292,306" fill="none" stroke="#F2C14E" stroke-width="1.6" opacity="0.85"/>
+<polygon points="292,298 292,314 308,306" fill="#F2C14E"/>
+<text x="300" y="330" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#8FA4B3">1:4</text>
+<text x="322" y="333" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#DCE6EC">IA</text>
+<line x1="308" y1="306" x2="796.0" y2="306" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<line x1="463.0" y1="306" x2="463.0" y2="316" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="410" y="316" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="423" cy="329" r="4.5" fill="#4CC38A"/>
+<text x="434" y="333.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Claude</text>
+<line x1="574.0" y1="306" x2="574.0" y2="316" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="521" y="316" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="534" cy="329" r="4.5" fill="#4CC38A"/>
+<text x="545" y="333.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Gemini</text>
+<line x1="685.0" y1="306" x2="685.0" y2="316" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="632" y="316" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="645" cy="329" r="4.5" fill="#4CC38A"/>
+<text x="656" y="333.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Tool use</text>
+<line x1="796.0" y1="306" x2="796.0" y2="316" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="743" y="316" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="756" cy="329" r="4.5" fill="#4CC38A"/>
+<text x="767" y="333.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">pgvector</text>
+<rect x="176" y="316" width="8" height="8" rx="1.5" fill="#F2C14E"/>
+<path d="M184,320 C240,320 236,361 292,361" fill="none" stroke="#F2C14E" stroke-width="1.6" opacity="0.85"/>
+<polygon points="292,353 292,369 308,361" fill="#F2C14E"/>
+<text x="300" y="385" text-anchor="middle" font-family="ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace" font-size="11" fill="#8FA4B3">1:5</text>
+<text x="322" y="388" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#DCE6EC">Operação</text>
+<line x1="308" y1="361" x2="907.0" y2="361" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<line x1="463.0" y1="361" x2="463.0" y2="371" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="410" y="371" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="423" cy="384" r="4.5" fill="#4CC38A"/>
+<text x="434" y="388.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Linux</text>
+<line x1="574.0" y1="361" x2="574.0" y2="371" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="521" y="371" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="534" cy="384" r="4.5" fill="#4CC38A"/>
+<text x="545" y="388.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Docker</text>
+<line x1="685.0" y1="361" x2="685.0" y2="371" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="632" y="371" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="645" cy="384" r="4.5" fill="#4CC38A"/>
+<text x="656" y="388.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">nginx</text>
+<line x1="796.0" y1="361" x2="796.0" y2="371" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="743" y="371" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="756" cy="384" r="4.5" fill="#4CC38A"/>
+<text x="767" y="388.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Git</text>
+<line x1="907.0" y1="361" x2="907.0" y2="371" stroke="#F2C14E" stroke-width="1.3" opacity="0.7"/>
+<rect x="854" y="371" width="106" height="26" rx="5" fill="#13232E" stroke="#2B4354" stroke-width="1.2"/>
+<circle cx="867" cy="384" r="4.5" fill="#4CC38A"/>
+<text x="878" y="388.5" font-family="-apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#DCE6EC">Vitest</text>
+</svg>

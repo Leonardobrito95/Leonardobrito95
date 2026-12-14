@@ -69,31 +69,47 @@ flowchart LR
 
 O código é privado porque trabalha com dados de clientes. Mostro e explico numa conversa.
 
-## Regras que a produção me ensinou
+## RFOs
 
-**Um número, uma definição.** O churn já foi calculado de mais de um jeito dentro da mesma empresa. Hoje ele tem uma definição escrita, combinada com a diretoria, e a tela mostra de onde cada número vem.
+No provedor, toda queda grande termina num RFO, o relatório que conta o que aconteceu, por quê e o que mudou. Estes são os meus, todos em sistemas que eu mesmo construí.
 
-**Teste não encosta em produção.** Um teste automatizado chegou a escrever na base real. Desde então os testes rodam isolados, e o deploy confere isso antes de subir.
+| RFO | Sintoma | Causa | O que mudou |
+|---|---|---|---|
+| **#1**<br>Um número, duas contas | Duas telas mostravam churn diferente com a mesma meta, e o valor de um mês já fechado mudava | Cada tela tinha a sua conta, e o histórico usava o status de hoje | Uma definição única, escrita e combinada com a diretoria |
+| **#2**<br>Teste em produção | Quedas que nunca aconteceram apareceram no histórico da rede | Um teste automatizado usava a conexão do banco real | Os testes rodam isolados, com trava de rede, e o deploy confere isso antes de subir |
+| **#3**<br>Monitor cego | Quatro dias sem nenhum alerta de rede, e ninguém estranhou o silêncio | A fonte passou a negar acesso, e o monitor só anotava o erro no log | Falha de leitura agora alerta pelo mesmo canal das quedas, e cada tela mostra a idade do dado |
 
-**O monitor também precisa de monitor.** A fonte de dados da rede já passou dias respondendo vazio sem ninguém perceber. Agora o sistema avisa quando a própria fonte para de responder, e cada tela mostra a idade do dado.
+E uma regra que vale para qualquer tela: o sócio recebe a interpretação, a operação recebe o dado, e hipótese nunca aparece como fato.
 
-**A tela fala a língua de quem lê.** O sócio recebe a interpretação, a operação recebe o dado, e hipótese não aparece como fato para nenhum dos dois.
+## Topologia
 
-## Ferramentas
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/topologia-escuro.svg">
+  <img src="assets/topologia-claro.svg" width="100%" alt="Minhas ferramentas desenhadas como uma rede GPON: SQL é a OLT, e cada área é uma porta PON com as suas ferramentas.">
+</picture>
 
-| Área | O que uso em produção |
-|---|---|
-| Dados | SQL em PostgreSQL, MySQL/MariaDB e MongoDB, modelagem para leitura, ETL agendado, Prisma |
-| Análise e BI | Power BI (DAX, Power Query), pandas, Streamlit, Plotly |
-| Backend | TypeScript com Express, Python com FastAPI e Flask |
-| Frontend | Vue 3, TypeScript, Vite |
-| IA | Claude e Gemini com chamada de ferramentas, RAG com pgvector, anonimização antes do modelo |
-| Operação | Linux, systemd, Docker, nginx, Git, Vitest, integrações REST com ERP, atendimento e WhatsApp |
+<details>
+<summary>Versão em texto</summary>
+
+| Área | Em produção | Em estudo |
+|---|---|---|
+| Dados | SQL em PostgreSQL, MySQL/MariaDB e MongoDB, Prisma, ETL agendado, modelagem para leitura | |
+| BI | Power BI (DAX, Power Query), pandas, Plotly, Streamlit | |
+| Backend | TypeScript com Node.js e Express, Python com FastAPI e Flask | C# com .NET |
+| Frontend | Vue 3, TypeScript, Vite | Angular |
+| IA | Claude e Gemini com chamada de ferramentas, RAG com pgvector, anonimização antes do modelo | |
+| Operação | Linux, systemd, Docker, nginx, Git, Vitest, integrações REST com ERP, atendimento e WhatsApp | |
+
+</details>
 
 ## Fora do expediente
 
 Um app Android que lê a telemetria do meu carro pela porta OBD-II, só leitura e offline.
 
-## Contato
+## Abrir uma O.S. comigo
 
-[LinkedIn](https://www.linkedin.com/in/leonardobrito95/) · [leonardo.brito@outlook.com](mailto:leonardo.brito@outlook.com)
+| Campo | Preenchimento |
+|---|---|
+| Assunto | vaga de dados, uma ideia ou uma conversa sobre fibra |
+| Canal | [LinkedIn](https://www.linkedin.com/in/leonardobrito95/) ou [leonardo.brito@outlook.com](mailto:leonardo.brito@outlook.com) |
+| Prioridade | alta, se for vaga de Analista de Dados ou Analytics Engineer |
